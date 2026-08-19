@@ -17,6 +17,7 @@ import Footer from "./components/Footer";
 import GalleryPreview, { GalleryImage } from "./components/GalleryPreview";
 import Gallery from "./components/Gallery";
 import Newsletter from "./components/Newsletter";
+import { Analytics } from '@vercel/analytics/react';
 
 function PublicSite() {
   const [galleryImages, setGalleryImages] = useState<GalleryImage[]>([]);
@@ -82,6 +83,7 @@ export default function App() {
           session ? <AdminDashboard /> : <AdminLogin />
         } />
       </Routes>
+      <Analytics />
     </BrowserRouter>
   )
 }
